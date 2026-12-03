@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>METIER — Serviços Digitais | Sites, Landing Pages, Lojas e Identidade Visual</title>
+  <meta name="description" content="Sites, landing pages, lojas virtuais, identidade visual, design gráfico e edição de vídeos. Landing pages a partir de R$ 597, sites de R$ 497 a R$ 1.997, site personalizado sob orçamento e manutenção a partir de R$ 90/mês.">
+  <meta name="theme-color" content="#050505">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="METIER Serviços Digitais">
+  <meta property="og:title" content="METIER — Sua ideia, nossa criação.">
+  <meta property="og:description" content="Sites, landing pages, lojas virtuais, identidade visual, design gráfico e edição de vídeos. Projeto sob medida, prazo definido e preços de referência.">
+  <link rel="icon" href="assets/metier-mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <noscript>
+    <style>
+      .pricing__tabs { display: none; }
+      .tab-panel[hidden] { display: block !important; }
+      .reveal { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h14M13 6l6 6-6 6"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m5 12 4 4L19 6"/>
+    </symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24">
+      <path d="M12 5v14M5 12h14"/>
+    </symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/>
+    </symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24">
+      <path d="M14 5c3-2 5-2 5-2s0 2-2 5l-4 4-3-3 4-4Z"/>
+      <path d="m9 15-3 3M7 13l-2 2 4 4 2-2"/>
+      <circle cx="15" cy="9" r="1.2"/>
+    </symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24">
+      <path d="M3 4h2l2.5 11h10L20 7H6"/>
+      <circle cx="9" cy="20" r="1.5"/>
+      <circle cx="18" cy="20" r="1.5"/>
+    </symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24">
+      <path d="m12 19 7-7-4-4-7 7-2 6 6-2Z"/>
+      <path d="m14 6 4 4M4 20h5"/>
+    </symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24">
+      <path d="m12 3 9 5-9 5-9-5 9-5Z"/>
+      <path d="m3 12 9 5 9-5M3 16l9 5 9-5"/>
+    </symbol>
+    <symbol id="i-video" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="14" height="14" rx="2"/>
+      <path d="m17 10 4-2v8l-4-2M9 9l4 3-4 3V9Z"/>
+    </symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24">
+      <path d="M20 11.5a8 8 0 0 1-11.9 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"/>
+      <path d="M9 8.5c.3 2.6 2 4.3 4.6 4.6.5.1 1-.2 1.2-.7l.2-.6-2-.9-.5.7c-.8-.3-1.5-1-1.9-1.8l.7-.5-.9-2-.6.2c-.5.2-.8.7-.8 1Z"/>
+    </symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="5"/>
+      <circle cx="12" cy="12" r="4"/>
+      <circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="2"/>
+      <path d="m4 7 8 6 8-6"/>
+    </symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24">
+      <path d="M12 3c.6 5.4 3.6 8.4 9 9-5.4.6-8.4 3.6-9 9-.6-5.4-3.6-8.4-9-9 5.4-.6 8.4-3.6 9-9Z"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" id="topo">
+    <div class="container header__inner">
+      <a class="brand" href="#topo" aria-label="METIER Serviços Digitais - voltar ao topo">
+        <img class="brand__mark" src="assets/metier-mark.svg" alt="" width="38" height="38">
+        <span class="brand__type">
+          <span class="brand__name">METIER</span>
+          <span class="brand__sub">SERVIÇOS DIGITAIS</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#processo">Processo</a>
+        <a href="#precos">Preços</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav__cta" href="#contato">Pedir orçamento <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <div class="hero__glow"></div>
+        <div class="hero__orbit hero__orbit--a"></div>
+        <div class="hero__orbit hero__orbit--b"></div>
+        <div class="hero__orbit hero__orbit--c"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__dot"></span> Design que posiciona · Código que converte</p>
+          <h1 class="hero__title" id="hero-title">
+            Sua marca <em>no centro.</em><br>
+            Sua ideia <span class="chrome">em movimento.</span>
+          </h1>
+          <p class="hero__lead">Sites, landing pages, lojas virtuais e identidade visual para negócios que querem ser levados a sério — no celular, no Google e no primeiro clique.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#contato">Pedir orçamento <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <a class="btn btn--ghost" href="#precos">Ver preços</a>
+          </div>
+          <ul class="hero__proof">
+            <li>Projeto sob medida</li>
+            <li>Prazo definido</li>
+            <li>Suporte direto</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="visual__rings">
+            <span class="ring ring--a"></span>
+            <span class="ring ring--b"></span>
+            <span class="ring ring--c"></span>
+          </div>
+          <img class="visual__mark" src="assets/metier-mark.svg" alt="" width="360" height="360">
+
+          <div class="float-card float-card--top">
+            <span class="float-card__icon"><svg class="icon"><use href="#i-spark"></use></svg></span>
+            <span><strong>design sob medida</strong><small>Nada de template genérico</small></span>
+          </div>
+          <div class="float-card float-card--left">
+            <span class="float-card__icon"><svg class="icon"><use href="#i-globe"></use></svg></span>
+            <span><strong>mobile-first</strong><small>Experiência que começa no celular</small></span>
+          </div>
+          <div class="float-card float-card--bottom">
+            <span class="float-card__icon"><svg class="icon"><use href="#i-check"></use></svg></span>
+            <span><strong>SEO técnico</strong><small>Estrutura para ser encontrada</small></span>
+          </div>
+
+          <div class="visual__caption"><span>01</span> DESIGN · CÓDIGO · RESULTADO</div>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#servicos" aria-label="Rolar para serviços">
+        <span></span> explore
+      </a>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>Sites institucionais</span><i></i>
+          <span>Landing pages</span><i></i>
+          <span>Lojas virtuais</span><i></i>
+          <span>Identidade visual</span><i></i>
+          <span>Design gráfico</span><i></i>
+          <span>Edição de vídeo</span><i></i>
+        </div>
+        <div class="marquee__group">
+          <span>Sites institucionais</span><i></i>
+          <span>Landing pages</span><i></i>
+          <span>Lojas virtuais</span><i></i>
+          <span>Identidade visual</span><i></i>
+          <span>Design gráfico</span><i></i>
+          <span>Edição de vídeo</span><i></i>
+        </div>
+      </div>
+    </div>
+
+    <section class="section services" id="servicos" aria-labelledby="servicos-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">01 — O que fazemos</p>
+            <h2 class="section-title" id="servicos-title">Tudo o que sua marca precisa para existir — e acontecer — no digital.</h2>
+          </div>
+          <p class="section-lead">Do primeiro rascunho do logo ao site que sustenta a operação. Design, conteúdo e tecnologia no mesmo lugar, com escopo claro e entrega combinada.</p>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card reveal">
+            <span class="service-card__num">01</span>
+            <span class="service-card__icon"><svg class="icon"><use href="#i-globe"></use></svg></span>
+            <h3>Desenvolvimento de Sites</h3>
+            <p>Sites institucionais e projetos personalizados, rápidos, responsivos e organizados para apresentar sua empresa com clareza. Estrutura pensada para o Google e para quem decide.</p>
+            <a href="#precos" data-tab-target="sites">Ver modelos <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__num">02</span>
+            <span class="service-card__icon"><svg class="icon"><use href="#i-rocket"></use></svg></span>
+            <h3>Landing Pages</h3>
+            <p>Páginas focadas em uma ação: pedir orçamento, agendar, comprar ou entrar em contato. Copy, design e rastreamento trabalhando juntos.</p>
+            <a href="#precos" data-tab-target="landing">Ver modelos <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__num">03</span>
+            <span class="service-card__icon"><svg class="icon"><use href="#i-cart"></use></svg></span>
+            <h3>Lojas Virtuais</h3>
+            <p>Catálogo, pagamento, frete e integrações. Uma loja simples de operar e pronta para vender no celular, sem complicar a vida de quem compra.</p>
+            <a href="#precos" data-tab-target="lojas">Ver modelos <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__num">04</span>
+            <span class="service-card__icon"><svg class="icon"><use href="#i-pen"></use></svg></span>
+            <h3>Identidade Visual</h3>
+            <p>Logo, paleta, tipografia e manual da marca. Um sistema visual que funciona no cartão, na fachada, no uniforme e no Instagram.</p>
+            <a href="#precos" data-tab-target="identidade">Ver modelos <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__num">05</span>
+            <span class="service-card__icon"><svg class="icon"><use href="#i-layers"></use></svg></span>
+            <h3>Design Gráfico</h3>
+            <p>Artes para redes sociais, banners, cardápios, apresentações e materiais que precisam parecer tão bons quanto o seu produto.</p>
+            <a href="#precos" data-tab-target="design">Ver modelos <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__num">06</span>
+            <span class="service-card__icon"><svg class="icon"><use href="#i-video"></use></svg></span>
+            <h3>Edição de Vídeos</h3>
+            <p>Reels, YouTube e vídeos institucionais com ritmo, legenda e acabamento profissional. Conteúdo que segura a atenção nos primeiros segundos.</p>
+            <a href="#precos" data-tab-target="video">Ver modelos <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section why" id="diferenciais" aria-labelledby="why-title">
+      <div class="container why__inner">
+        <div class="why__intro">
+          <p class="eyebrow">02 — Por que a METIER</p>
+          <h2 class="section-title" id="why-title">Não é só um site bonito. É uma peça a mais trabalhando pelo seu negócio.</h2>
+          <p class="section-lead">Design sem intenção é decoração. A gente começa pelo objetivo — vender, agendar, apresentar, posicionar — e constrói cada seção em volta dele.</p>
+          <a class="btn btn--ghost" href="#processo">Conhecer o processo <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </div>
+
+        <div class="why__list">
+          <article class="why-item reveal">
+            <span>01</span>
+            <div><h3>Design com intenção</h3><p>Cada seção tem uma função: explicar, provar ou levar à ação. Nada está ali só para preencher espaço.</p></div>
+          </article>
+          <article class="why-item reveal">
+            <span>02</span>
+            <div><h3>Entrega combinada</h3><p>Escopo, prazo e valor fechados antes de começar. Você sabe o que recebe e quando.</p></div>
+          </article>
+          <article class="why-item reveal">
+            <span>03</span>
+            <div><h3>Tecnologia leve</h3><p>Páginas rápidas, responsivas e com estrutura de SEO. O básico que muita gente esquece.</p></div>
+          </article>
+          <article class="why-item reveal">
+            <span>04</span>
+            <div><h3>Comunicação direta</h3><p>Você fala com quem executa, não com uma central. Menos ruído, mais decisão.</p></div>
+          </article>
+          <article class="why-item reveal">
+            <span>05</span>
+            <div><h3>Transparência</h3><p>Sem taxa escondida, sem promessa vazia. O que não está no escopo é combinado antes.</p></div>
+          </article>
+          <article class="why-item reveal">
+            <span>06</span>
+            <div><h3>Suporte depois</h3><p>Entrega não é despedida. Planos de manutenção para atualizar, proteger e evoluir.</p></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats">
+          <div><strong>6</strong><span>frentes de serviço</span></div>
+          <div><strong>7–30</strong><span>dias de prazo</span></div>
+          <div><strong>1</strong><span>ponto de contato</span></div>
+          <div><strong>0</strong><span>taxa escondida</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" id="processo" aria-labelledby="processo-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow">03 — Como funciona</p>
+          <h2 class="section-title" id="processo-title">Do briefing à publicação, sem labirinto.</h2>
+          <p class="section-lead">Um processo simples, com etapas visíveis e aprovação antes de cada avanço. Você acompanha, opina e aprova.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3>Briefing</h3>
+            <p>Uma conversa de 15 a 30 minutos para entender o negócio, o público e o objetivo do projeto.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <h3>Proposta</h3>
+            <p>Você recebe escopo, prazo e valor por escrito. Se fizer sentido, a gente começa.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <h3>Produção</h3>
+            <p>Design e desenvolvimento em etapas. Você acompanha e aprova antes de publicar.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">04</span>
+            <h3>Entrega</h3>
+            <p>Site no ar, treinamento rápido e suporte combinado. Sua marca pronta para o próximo passo.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section pricing" id="precos" aria-labelledby="precos-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">04 — Preços de referência</p>
+            <h2 class="section-title" id="precos-title">Transparência antes do orçamento.</h2>
+          </div>
+          <p class="section-lead">Landing pages a partir de R$ 597, sites de R$ 497 a R$ 1.997 e projetos personalizados sob orçamento. Manutenção a partir de R$ 90/mês. O valor final depende do escopo, do conteúdo e das integrações — nada começa sem proposta aprovada.</p>
+        </div>
+
+        <div class="pricing__tabs" role="tablist" aria-label="Categorias de preço">
+          <button class="tab is-active" type="button" role="tab" aria-selected="true" aria-controls="panel-landing" id="tab-landing" data-tab="landing">Landing pages</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-sites" id="tab-sites" data-tab="sites" tabindex="-1">Sites</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-mensal" id="tab-mensal" data-tab="mensal" tabindex="-1">Manutenção</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-lojas" id="tab-lojas" data-tab="lojas" tabindex="-1">Lojas</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-identidade" id="tab-identidade" data-tab="identidade" tabindex="-1">Identidade</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-design" id="tab-design" data-tab="design" tabindex="-1">Design</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-video" id="tab-video" data-tab="video" tabindex="-1">Vídeo</button>
+        </div>
+
+        <div class="pricing__panels">
+          <div class="tab-panel" id="panel-sites" role="tabpanel" aria-labelledby="tab-sites" data-panel="sites" hidden>
+            <div class="site-table-wrap">
+              <table class="site-table" aria-label="Modelos de sites, preços e especificações">
+                <thead>
+                  <tr>
+                    <th scope="col">Modelo</th>
+                    <th scope="col">Investimento</th>
+                    <th scope="col">Páginas</th>
+                    <th scope="col">O que inclui</th>
+                    <th scope="col">Prazo</th>
+                    <th scope="col">Ação</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="site-table__row--custom">
+                    <th scope="row">
+                      <span class="site-table__badge">Sob medida</span>
+                      <span class="site-table__name">Site Personalizado</span>
+                      <span class="site-table__tagline">Você explica, a gente desenha e negocia.</span>
+                    </th>
+                    <td data-label="Investimento"><span class="site-table__price site-table__price--custom">A combinar</span></td>
+                    <td data-label="Páginas">Sob medida</td>
+                    <td data-label="O que inclui">Páginas, blog, integrações, área de membros ou sistema. O escopo é fechado com você antes do orçamento.</td>
+                    <td data-label="Prazo">Sob consulta</td>
+                    <td data-label="Ação"><a class="btn btn--ghost site-table__cta" href="#contato" data-service="Site personalizado">Conversar</a></td>
+                  </tr>
+
+                  <tr>
+                    <th scope="row">
+                      <span class="site-table__name">Site Profissional</span>
+                      <span class="site-table__tagline">Autoridade, conteúdo e atualização fácil.</span>
+                    </th>
+                    <td data-label="Investimento"><span class="site-table__price"><small>R$</small>1.997</span></td>
+                    <td data-label="Páginas">Até 8 páginas</td>
+                    <td data-label="O que inclui">Blog com painel de edição, SEO on-page, Analytics, formulário, WhatsApp e 2 revisões.</td>
+                    <td data-label="Prazo">15–20 dias</td>
+                    <td data-label="Ação"><a class="btn btn--ghost site-table__cta" href="#contato" data-service="Site institucional">Começar</a></td>
+                  </tr>
+
+                  <tr class="site-table__row--featured">
+                    <th scope="row">
+                      <span class="site-table__badge">Mais escolhido</span>
+                      <span class="site-table__name">Site Institucional</span>
+                      <span class="site-table__tagline">O site que a maioria das empresas precisa.</span>
+                    </th>
+                    <td data-label="Investimento"><span class="site-table__price"><small>R$</small>1.497</span></td>
+                    <td data-label="Páginas">Até 6 páginas</td>
+                    <td data-label="O que inclui">Galeria, formulário, Google Maps, Analytics, SEO básico e 2 revisões.</td>
+                    <td data-label="Prazo">10–15 dias</td>
+                    <td data-label="Ação"><a class="btn btn--primary site-table__cta" href="#contato" data-service="Site institucional">Começar</a></td>
+                  </tr>
+
+                  <tr>
+                    <th scope="row">
+                      <span class="site-table__name">Site Essencial</span>
+                      <span class="site-table__tagline">Presença profissional, sem excesso.</span>
+                    </th>
+                    <td data-label="Investimento"><span class="site-table__price"><small>R$</small>1.197</span></td>
+                    <td data-label="Páginas">Até 4 páginas</td>
+                    <td data-label="O que inclui">Formulário, Google Maps, WhatsApp, SEO básico e 1 revisão.</td>
+                    <td data-label="Prazo">7–10 dias</td>
+                    <td data-label="Ação"><a class="btn btn--ghost site-table__cta" href="#contato" data-service="Site institucional">Começar</a></td>
+                  </tr>
+
+                  <tr>
+                    <th scope="row">
+                      <span class="site-table__name">Site One Page</span>
+                      <span class="site-table__tagline">Tudo em uma página, direto ao ponto.</span>
+                    </th>
+                    <td data-label="Investimento"><span class="site-table__price"><small>R$</small>797</span></td>
+                    <td data-label="Páginas">1 página · até 5 seções</td>
+                    <td data-label="O que inclui">Formulário, WhatsApp, pixel de conversão, SEO básico e 1 revisão.</td>
+                    <td data-label="Prazo">5–7 dias</td>
+                    <td data-label="Ação"><a class="btn btn--ghost site-table__cta" href="#contato" data-service="Site institucional">Começar</a></td>
+                  </tr>
+
+                  <tr>
+                    <th scope="row">
+                      <span class="site-table__name">Cartão Digital</span>
+                      <span class="site-table__tagline">Seu contato no celular do cliente.</span>
+                    </th>
+                    <td data-label="Investimento"><span class="site-table__price"><small>R$</small>497</span></td>
+                    <td data-label="Páginas">1 página · 3 seções</td>
+                    <td data-label="O que inclui">WhatsApp, Google Maps, SEO básico, layout responsivo e 1 revisão.</td>
+                    <td data-label="Prazo">3 dias</td>
+                    <td data-label="Ação"><a class="btn btn--ghost site-table__cta" href="#contato" data-service="Site institucional">Começar</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="table-note">Modelos fixos do maior para o menor investimento. Todos incluem layout responsivo, SSL, WhatsApp, Google Maps, SEO básico e 1 revisão; formulário, Analytics, blog e revisões extras variam conforme o modelo. No Site Personalizado, você explica o que precisa no formulário; a gente fecha o escopo e negocia o valor. Domínio e hospedagem do projeto ficam à parte; a manutenção por quantidade inclui hospedagem compartilhada e SSL.</p>
+          </div>
+
+          <div class="tab-panel is-active" id="panel-landing" role="tabpanel" aria-labelledby="tab-landing" data-panel="landing">
+            <div class="plans">
+              <article class="plan">
+                <div class="plan__head">
+                  <span class="plan__name">Essencial</span>
+                  <span class="plan__from">a partir de</span>
+                  <span class="plan__price"><small>R$</small>597</span>
+                  <p class="plan__tagline">Uma oferta. Uma ação.</p>
+                </div>
+                <ul class="plan__features">
+                  <li><svg class="icon"><use href="#i-check"></use></svg> 1 página com até 5 seções</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Formulário e WhatsApp</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Pixel Meta/Google e SEO básico</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> 1 revisão</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Entrega em 5 dias</li>
+                </ul>
+                <a class="btn btn--ghost btn--full plan__cta" href="#contato" data-service="Landing page">Começar</a>
+              </article>
+
+              <article class="plan plan--featured">
+                <span class="plan__badge">Mais escolhido</span>
+                <div class="plan__head">
+                  <span class="plan__name">Pro</span>
+                  <span class="plan__from">a partir de</span>
+                  <span class="plan__price"><small>R$</small>997</span>
+                  <p class="plan__tagline">Copy, design e rastreamento.</p>
+                </div>
+                <ul class="plan__features">
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Até 7 seções</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Copy assistida</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Formulário e WhatsApp</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Pixel, eventos e SEO básico</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> 2 revisões</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Entrega em 7–10 dias</li>
+                </ul>
+                <a class="btn btn--primary btn--full plan__cta" href="#contato" data-service="Landing page">Começar</a>
+              </article>
+
+              <article class="plan">
+                <div class="plan__head">
+                  <span class="plan__name">Premium</span>
+                  <span class="plan__from">a partir de</span>
+                  <span class="plan__price"><small>R$</small>1.497</span>
+                  <p class="plan__tagline">Campanha completa.</p>
+                </div>
+                <ul class="plan__features">
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Até 9 seções</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Estrutura de copy</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Integração com CRM ou e-mail</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Pixel, eventos e SEO básico</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> 3 revisões e 15 dias de suporte</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Entrega em 10–15 dias</li>
+                </ul>
+                <a class="btn btn--ghost btn--full plan__cta" href="#contato" data-service="Landing page">Começar</a>
+              </article>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="panel-lojas" role="tabpanel" aria-labelledby="tab-lojas" data-panel="lojas" hidden>
+            <div class="plans">
+              <article class="plan">
+                <div class="plan__head">
+                  <span class="plan__name">Express</span>
+                  <span class="plan__from">a partir de</span>
+                  <span class="plan__price"><small>R$</small>1.497</span>
+                  <p class="plan__tagline">Sua primeira loja no ar.</p>
+                </div>
+                <ul class="plan__features">
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Até 20 produtos</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Tema pronto e responsivo</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Pix, cartão e frete</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> WhatsApp e 1 revisão</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Entrega em 7–10 dias</li>
+                </ul>
+                <a class="btn btn--ghost btn--full plan__cta" href="#contato" data-service="Loja virtual">Começar</a>
+              </article>
+
+              <article class="plan plan--featured">
+                <span class="plan__badge">Mais escolhido</span>
+                <div class="plan__head">
+                  <span class="plan__name">Profissional</span>
+                  <span class="plan__from">a partir de</span>
+                  <span class="plan__price"><small>R$</small>2.497</span>
+                  <p class="plan__tagline">Pronta para vender.</p>
+                </div>
+                <ul class="plan__features">
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Até 50 produtos</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Tema adaptado à marca</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Cupons e recuperação de carrinho</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Analytics e WhatsApp</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> 2 revisões</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Entrega em 15–20 dias</li>
+                </ul>
+                <a class="btn btn--primary btn--full plan__cta" href="#contato" data-service="Loja virtual">Começar</a>
+              </article>
+
+              <article class="plan">
+                <div class="plan__head">
+                  <span class="plan__name">Premium</span>
+                  <span class="plan__from">a partir de</span>
+                  <span class="plan__price"><small>R$</small>2.997</span>
+                  <p class="plan__tagline">Operação completa.</p>
+                </div>
+                <ul class="plan__features">
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Até 100 produtos</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Tema personalizado</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Integrações e SEO básico</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> 2 revisões</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Entrega em 20–30 dias</li>
+                </ul>
+                <a class="btn btn--ghost btn--full plan__cta" href="#contato" data-service="Loja virtual">Começar</a>
+              </article>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="panel-identidade" role="tabpanel" aria-labelledby="tab-identidade" data-panel="identidade" hidden>
+            <div class="plans">
+              <article class="plan">
+                <div class="plan__head">
+                  <span class="plan__name">Logo Essencial</span>
+                  <span class="plan__from">a partir de</span>
+                  <span class="plan__price"><small>R$</small>597</span>
+                  <p class="plan__tagline">A marca em sua forma mais direta.</p>
+                </div>
+                <ul class="plan__features">
+                  <li><svg class="icon"><use href="#i-check"></use></svg> 3 conceitos</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> 2 revisões</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> PNG, SVG e PDF</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Guia de uso de 1 página</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Entrega em 5–7 dias</li>
+                </ul>
+                <a class="btn btn--ghost btn--full plan__cta" href="#contato" data-service="Identidade visual">Começar</a>
+              </article>
+
+              <article class="plan plan--featured">
+                <span class="plan__badge">Mais escolhido</span>
+                <div class="plan__head">
+                  <span class="plan__name">Profissional</span>
+                  <span class="plan__from">a partir de</span>
+                  <span class="plan__price"><small>R$</small>1.497</span>
+                  <p class="plan__tagline">Um sistema visual coerente.</p>
+                </div>
+                <ul class="plan__features">
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Logo e variações</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Paleta e tipografia</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Cartão e perfil social</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Mini manual de 8 páginas</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> 3 revisões</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Entrega em 10–15 dias</li>
+                </ul>
+                <a class="btn btn--primary btn--full plan__cta" href="#contato" data-service="Identidade visual">Começar</a>
+              </article>
+
+              <article class="plan">
+                <div class="plan__head">
+                  <span class="plan__name">Premium</span>
+                  <span class="plan__from">a partir de</span>
+                  <span class="plan__price"><small>R$</small>2.997</span>
+                  <p class="plan__tagline">A marca inteira, do símbolo ao manual.</p>
+                </div>
+                <ul class="plan__features">
+                  <li><svg class="icon"><use href="#i-check"></use></svg> 4 conceitos e logo</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Papelaria e templates sociais</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Manual com 20+ páginas</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> 4 revisões</li>
+                  <li><svg class="icon"><use href="#i-check"></use></svg> Entrega em 20–30 dias</li>
+                </ul>
+                <a class="btn btn--ghost btn--full plan__cta" href="#contato" data-service="Identidade visual">Começar</a>
+              </article>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="panel-design" role="tabpanel" aria-labelledby="tab-design" data-panel="design" hidden>
+            <div class="price-list">
+              <div class="price-row"><span>Pacote 30 artes</span><strong>R$ 1.197</strong></div>
+              <div class="price-row"><span>Pacote 20 artes</span><strong>R$ 897</strong></div>
+              <div class="price-row"><span>Apresentação até 10 slides</span><strong>R$ 597</strong></div>
+              <div class="price-row"><span>Pacote 10 artes</span><strong>R$ 497</strong></div>
+              <div class="price-row"><span>Cardápio digital</span><strong>R$ 397</strong></div>
+              <div class="price-row"><span>Banner ou capa</span><strong>R$ 197</strong></div>
+              <div class="price-row"><span>Cartão de visita digital</span><strong>R$ 197</strong></div>
+              <div class="price-row"><span>Arte avulsa</span><strong>R$ 97</strong></div>
+              <div class="price-row price-row--highlight"><span>Design mensal · 8 artes</span><strong>R$ 247<em>/mês</em></strong></div>
+              <div class="price-row price-row--highlight"><span>Design mensal · 12 artes</span><strong>R$ 397<em>/mês</em></strong></div>
+            </div>
+            <p class="table-note">Pacotes começam em R$ 497. Itens avulsos ficam abaixo disso. Ilustrações complexas e campanhas completas sob orçamento.</p>
+            <a class="btn btn--ghost" href="#contato" data-service="Design gráfico">Pedir orçamento de design <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </div>
+
+          <div class="tab-panel" id="panel-video" role="tabpanel" aria-labelledby="tab-video" data-panel="video" hidden>
+            <div class="price-list">
+              <div class="price-row"><span>Vídeo institucional até 2 min</span><strong>R$ 2.997</strong></div>
+              <div class="price-row"><span>Vídeo institucional até 1 min</span><strong>R$ 1.997</strong></div>
+              <div class="price-row"><span>Pacote 8 reels</span><strong>R$ 1.297</strong></div>
+              <div class="price-row"><span>YouTube até 10 min</span><strong>R$ 797</strong></div>
+              <div class="price-row"><span>Pacote 4 reels</span><strong>R$ 697</strong></div>
+              <div class="price-row"><span>Motion graphics de 15s</span><strong>R$ 497</strong></div>
+              <div class="price-row"><span>Reels ou TikTok avulso</span><strong>R$ 197</strong></div>
+              <div class="price-row price-row--highlight"><span>Edição mensal · 4 reels</span><strong>R$ 397<em>/mês</em></strong></div>
+            </div>
+            <p class="table-note">Valores de edição. Captação, gravação e locução ficam à parte. Conteúdo gravado em celular também pode ser editado.</p>
+            <a class="btn btn--ghost" href="#contato" data-service="Edição de vídeo">Pedir orçamento de vídeo <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </div>
+
+          <div class="tab-panel" id="panel-mensal" role="tabpanel" aria-labelledby="tab-mensal" data-panel="mensal" hidden>
+            <div class="maintenance">
+              <div class="maintenance__intro">
+                <p class="eyebrow">Manutenção por quantidade</p>
+                <h3 class="maintenance__title">Escolha quantas manutenções você precisa por mês.</h3>
+                <p class="maintenance__lead">Uma manutenção é um ajuste pequeno de até 20 minutos. O mínimo são 3 por mês — R$ 90. De 3 a 20, cada uma custa R$ 30.</p>
+                <ul class="maintenance__includes">
+                  <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Hospedagem compartilhada e SSL para 1 site</li>
+                  <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Backup semanal e monitoramento de uptime</li>
+                  <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Atualizações de segurança e suporte por WhatsApp</li>
+                  <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Resumo mensal do que foi feito</li>
+                </ul>
+                <p class="maintenance__micro">O domínio fica no seu nome, por cerca de R$ 40/ano.</p>
+              </div>
+
+              <div class="maintenance__panel">
+                <label class="maintenance__label" for="maintenance-qty">Manutenções por mês</label>
+                <div class="qty-control">
+                  <button type="button" data-qty-step="-1" aria-label="Diminuir uma manutenção">−</button>
+                  <input id="maintenance-qty" type="number" min="3" max="20" step="1" value="3" inputmode="numeric" aria-describedby="maintenance-summary">
+                  <button type="button" data-qty-step="1" aria-label="Aumentar uma manutenção">+</button>
+                </div>
+                <div class="maintenance__presets" role="group" aria-label="Quantidades mais comuns">
+                  <button type="button" data-qty="3" class="is-active">3</button>
+                  <button type="button" data-qty="6">6</button>
+                  <button type="button" data-qty="10">10</button>
+                  <button type="button" data-qty="15">15</button>
+                  <button type="button" data-qty="20">20</button>
+                </div>
+
+                <div class="maintenance__result" aria-live="polite">
+                  <span class="maintenance__result-label">Total mensal</span>
+                  <p class="maintenance__price"><small>R$</small><strong id="maintenance-total">90</strong><em>/mês</em></p>
+                  <p class="maintenance__summary" id="maintenance-summary">3 manutenções · R$ 30 por manutenção</p>
+                  <a class="btn btn--primary btn--full" id="maintenance-cta" href="#contato" data-service="Manutenção por quantidade" data-maintenance-cta><span id="maintenance-cta-label">Contratar 3 manutenções</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+                </div>
+                <p class="maintenance__micro">Renovação mensal. Cancele ou ajuste a quantidade até 5 dias antes do próximo ciclo.</p>
+              </div>
+            </div>
+
+            <div class="maintenance__details">
+              <article class="maintenance__card">
+                <h3>O que conta como 1 manutenção</h3>
+                <ul class="maintenance__list">
+                  <li>Troca de textos, imagens, links, horários ou preços</li>
+                  <li>Atualização de telefone, endereço ou redes sociais</li>
+                  <li>Ajuste de botão, formulário ou seção existente</li>
+                  <li>Publicação de 1 post ou produto simples</li>
+                  <li>Pequena correção visual ou de conteúdo</li>
+                </ul>
+              </article>
+
+              <article class="maintenance__card">
+                <h3>O que não está incluído</h3>
+                <ul class="maintenance__list maintenance__list--muted">
+                  <li>Página nova, redesign ou layout do zero</li>
+                  <li>Integração com CRM, ERP, pagamento ou sistema</li>
+                  <li>Loja virtual, sistema web ou automação</li>
+                  <li>Copy do zero, campanha ou gestão de tráfego</li>
+                  <li>Urgência fora do horário comercial</li>
+                </ul>
+                <p>Esses itens recebem orçamento próprio.</p>
+              </article>
+            </div>
+
+            <div class="maintenance__how">
+              <div class="maintenance__how-head">
+                <h3>Como funciona a manutenção</h3>
+                <p>Atendimento de segunda a sexta, 9h–18h. Um ciclo simples: você pede, a gente confirma o custo em manutenções e executa.</p>
+              </div>
+              <ol class="maintenance__steps">
+                <li><span>01</span><div><h4>Escolha o volume</h4><p>Selecione de 3 a 20 manutenções por mês. O valor aparece na hora.</p></div></li>
+                <li><span>02</span><div><h4>Confirmação</h4><p>Enviamos escopo e valor por escrito. O ciclo começa depois do pagamento.</p></div></li>
+                <li><span>03</span><div><h4>Pedido vira chamado</h4><p>Você manda o ajuste pelo WhatsApp em dia útil. Confirmamos o custo em manutenções em até 1 dia útil.</p></div></li>
+                <li><span>04</span><div><h4>Execução e teste</h4><p>Fazemos a alteração em até 3 dias úteis, testamos e avisamos quando estiver no ar.</p></div></li>
+                <li><span>05</span><div><h4>Fechamento do mês</h4><p>Você recebe um resumo do que foi feito. Créditos não usados não acumulam.</p></div></li>
+                <li><span>06</span><div><h4>Renovação</h4><p>O plano renova por mês. Cancele ou ajuste a quantidade até 5 dias antes.</p></div></li>
+              </ol>
+            </div>
+
+            <p class="table-note"><strong>Importante:</strong> cada manutenção cobre até 20 minutos. Se o pedido passar disso, avisamos antes: ele pode consumir mais de uma manutenção ou virar orçamento à parte. Manutenção extra fora do plano: R$ 40. O plano cobre 1 site; lojas, sistemas e sites com integrações têm condições próprias.</p>
+          </div>
+        </div>
+
+        <div class="pricing__note">
+          <p><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><strong>Todos os projetos incluem</strong> layout responsivo, SSL, WhatsApp, Google Maps, SEO básico e 1 rodada de revisão.</p>
+          <p><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><strong>Pagamento:</strong> 50% na aprovação e 50% na entrega. Nos 3 primeiros projetos, 50% só na aprovação do layout.</p>
+          <p><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><strong>Manutenção:</strong> cobrada por mês, no início de cada ciclo. Créditos não usados não acumulam.</p>
+          <p><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><strong>Não inclui:</strong> domínio, mensalidade de plataforma, gateway, fotos, vídeos, textos feitos do zero e anúncios.</p>
+        </div>
+        <p class="pricing__source">Referências de mercado em nov/2026: landing pages de R$ 399 a R$ 8.000 (mediana R$ 1.178,50); sites institucionais de R$ 421 a R$ 12.000 (mediana R$ 1.275); manutenção de R$ 49 a R$ 797/mês. Os modelos fixos da METIER ficam um pouco abaixo do que um profissional costuma cobrar, e o Site Personalizado é orçado pelo escopo.</p>
+      </div>
+    </section>
+
+    <section class="section proof" id="portfolio" aria-labelledby="proof-title">
+      <div class="container proof__inner">
+        <div class="proof__copy">
+          <p class="eyebrow">05 — Transparência</p>
+          <h2 class="section-title" id="proof-title">Portfólio em construção. Sem personagem.</h2>
+          <p>A METIER está começando. Em vez de encher esta página com cases que não existem, preferimos ser diretos: o que existe é método, trabalho e vontade de fazer bem feito. Os três primeiros projetos entram com condição de lançamento — 10% de desconto em projetos acima de R$ 1.200 (a manutenção mensal não entra), acompanhamento próximo e um espaço no portfólio, com seu aval.</p>
+          <p>Se você quer um fornecedor que promete o mundo, existem muitos. Se quer alguém que senta, entende e entrega o combinado, a conversa é outra.</p>
+          <a class="btn btn--primary" href="#contato">Quero ser um dos primeiros <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </div>
+
+        <div class="proof__visual" aria-hidden="true">
+          <div class="browser">
+            <div class="browser__bar"><span></span><span></span><span></span><em>seuprojeto.com.br</em></div>
+            <div class="browser__body">
+              <div class="browser__nav">
+                <span class="browser__logo">M</span>
+                <span></span><span></span><span></span>
+              </div>
+              <div class="browser__hero">
+                <span class="browser__eyebrow"></span>
+                <span class="browser__title"></span>
+                <span class="browser__title browser__title--short"></span>
+                <span class="browser__text"></span>
+                <span class="browser__btn"></span>
+              </div>
+              <div class="browser__cards"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+          <p class="proof__caption"><span>06</span> Projeto conceito — o próximo pode ser o seu.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__inner">
+        <div class="faq__intro">
+          <p class="eyebrow">06 — Dúvidas</p>
+          <h2 class="section-title" id="faq-title">Perguntas que sempre aparecem.</h2>
+          <p class="section-lead">Se a sua não estiver aqui, chama no WhatsApp. A gente responde sem enrolação.</p>
+          <a class="btn btn--ghost" href="#contato">Falar com a METIER <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </div>
+
+        <div class="faq__list">
+          <details class="faq-item" name="faq" open>
+            <summary><span class="faq__num">01</span><span>Quanto tempo leva para o site ficar pronto?</span><svg class="icon faq__plus" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <div class="faq__answer"><p>Depende do modelo: cartão digital em 3 dias, one page em 5–7 dias, site essencial em 7–10 dias e site institucional em 10–15 dias. Projetos com blog, integrações ou personalizados têm prazo definido na proposta. O prazo começa depois do briefing e da entrega do conteúdo.</p></div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary><span class="faq__num">02</span><span>O que eu preciso entregar para começar?</span><svg class="icon faq__plus" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <div class="faq__answer"><p>O ideal é ter logo, textos e fotos. Se ainda não tiver, a gente orienta o que produzir e pode criar esses materiais à parte. O projeto não trava por falta de conteúdo.</p></div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary><span class="faq__num">03</span><span>O valor inclui domínio e hospedagem?</span><svg class="icon faq__plus" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <div class="faq__answer"><p>O projeto não inclui domínio nem hospedagem. No plano de manutenção de site, a hospedagem compartilhada e o SSL estão inclusos; o domínio fica no seu nome, pago anualmente (cerca de R$ 40 a R$ 60).</p></div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary><span class="faq__num">04</span><span>Como funciona o pagamento?</span><svg class="icon faq__plus" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <div class="faq__answer"><p>50% na aprovação e 50% na entrega. Nos três primeiros projetos, você paga 50% só depois de aprovar o layout. Aceitamos Pix, cartão e boleto.</p></div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary><span class="faq__num">05</span><span>Posso parcelar?</span><svg class="icon faq__plus" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <div class="faq__answer"><p>Sim. Além do 50/50, dá para parcelar em até 3x no cartão, com a taxa da operadora. O valor e as condições ficam claros na proposta antes de começar.</p></div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary><span class="faq__num">06</span><span>O site vai aparecer no Google?</span><svg class="icon faq__plus" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <div class="faq__answer"><p>A gente entrega a estrutura técnica: títulos, descrições, velocidade, sitemap e Search Console. Aparecer bem depende também de conteúdo, concorrência e tempo. Ninguém sério garante a primeira posição.</p></div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary><span class="faq__num">07</span><span>E depois da entrega?</span><svg class="icon faq__plus" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <div class="faq__answer"><p>Todo projeto tem um período de suporte para corrigir erros. Depois, você pode seguir sozinho ou assinar a manutenção por quantidade: de 3 a 20 ajustes por mês, com hospedagem, SSL, backup e suporte.</p></div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary><span class="faq__num">08</span><span>Como funciona a manutenção por quantidade?</span><svg class="icon faq__plus" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <div class="faq__answer"><p>Cada manutenção é um pedido de até 20 minutos. O mínimo é 3 por mês (R$ 90) e cada uma custa R$ 30, até 20 por mês. Você escolhe o volume no simulador da seção de preços. Créditos não usados não acumulam.</p></div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary><span class="faq__num">09</span><span>O que não entra na manutenção?</span><svg class="icon faq__plus" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <div class="faq__answer"><p>Página nova, redesign, integração com sistemas, loja virtual, copy do zero, campanha e urgência fora do horário comercial. Esses itens têm orçamento próprio. Se um pedido passar de 20 minutos, avisamos antes de continuar.</p></div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary><span class="faq__num">10</span><span>Vocês atendem em todo o Brasil?</span><svg class="icon faq__plus" aria-hidden="true"><use href="#i-plus"></use></svg></summary>
+            <div class="faq__answer"><p>Sim. O atendimento é 100% remoto, por WhatsApp, e-mail e videochamada. Reuniões presenciais podem ser combinadas conforme a localização.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contato" aria-labelledby="contato-title">
+      <div class="container contact__inner">
+        <div class="contact__copy">
+          <p class="eyebrow">07 — Vamos começar</p>
+          <h2 class="section-title" id="contato-title">Sua ideia, nossa criação.</h2>
+          <p class="section-lead">Conte o que você precisa. Em até 1 dia útil, você recebe um retorno com os próximos passos — sem compromisso.</p>
+
+          <div class="seller-picker" role="group" aria-labelledby="seller-title">
+            <p class="seller-picker__eyebrow">Atendimento direto</p>
+            <h3 class="seller-picker__title" id="seller-title">Escolha seu vendedor</h3>
+            <div class="field">
+              <label for="vendedor">Com quem você quer falar?</label>
+              <select id="vendedor" name="vendedor" aria-describedby="seller-hint">
+                <option value="rafael">Rafael — (46) 99140-2020</option>
+                <option value="jose">José — (46) 8812-8819</option>
+                <option value="kevin">Kevin — (46) 9984-8385</option>
+                <option value="lucas">Lucas — (46) 9137-4988</option>
+                <option value="malaquias">Malaquias — (46) 9123-1486</option>
+              </select>
+            </div>
+            <a class="btn btn--primary btn--full seller-picker__cta" href="https://wa.me/5546991402020" target="_blank" rel="noopener" data-seller-whatsapp aria-label="Chamar Rafael no WhatsApp">
+              <span data-seller-cta>Chamar Rafael no WhatsApp</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+            </a>
+            <p class="seller-picker__hint" id="seller-hint" aria-live="polite">WhatsApp direto de <span data-seller-name>Rafael</span>: <span data-seller-phone>(46) 99140-2020</span>.</p>
+          </div>
+
+          <ul class="contact__list">
+            <li>
+              <span class="contact__icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></span>
+              <span><small>E-mail</small><a href="mailto:contato@metier.com.br">contato@metier.com.br</a></span>
+            </li>
+            <li>
+              <span class="contact__icon"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></span>
+              <span><small>Instagram</small><a href="https://instagram.com/metier.digital" target="_blank" rel="noopener">@metier.digital</a></span>
+            </li>
+            <li>
+              <span class="contact__icon"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></span>
+              <span><small>Atendimento</small><span>100% remoto · Brasil</span></span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact__form" id="briefing-form" novalidate>
+          <div class="field field--half">
+            <label for="nome">Seu nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Como podemos te chamar?" required>
+          </div>
+          <div class="field field--half">
+            <label for="whatsapp">WhatsApp</label>
+            <input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 99999-9999" required>
+          </div>
+          <div class="field field--half">
+            <label for="servico">Serviço de interesse</label>
+            <select id="servico" name="servico" required>
+              <option value="">Selecione</option>
+              <option>Site institucional</option>
+              <option>Site personalizado</option>
+              <option>Landing page</option>
+              <option>Loja virtual</option>
+              <option>Identidade visual</option>
+              <option>Design gráfico</option>
+              <option>Edição de vídeo</option>
+              <option>Manutenção por quantidade</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div class="field field--half">
+            <label for="orcamento">Orçamento previsto (projeto ou mês)</label>
+            <select id="orcamento" name="orcamento">
+              <option value="">Ainda não sei</option>
+              <option>Até R$ 600</option>
+              <option>R$ 600 a R$ 1.200</option>
+              <option>R$ 1.200 a R$ 2.000</option>
+              <option>R$ 2.000 a R$ 3.000</option>
+              <option>Acima de R$ 3.000</option>
+              <option>Manutenção: até R$ 300/mês</option>
+              <option>Manutenção: acima de R$ 300/mês</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="mensagem">Sobre o projeto</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte sobre o negócio, o prazo e o que você quer construir."></textarea>
+          </div>
+          <button class="btn btn--primary btn--full" type="submit">Enviar pelo WhatsApp <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg></button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+          <p class="form__privacy">Seus dados são usados apenas para responder a este contato. Ao enviar, o WhatsApp abre com a mensagem pronta para <strong data-seller-name>Rafael</strong>.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="brand" href="#topo" aria-label="METIER Serviços Digitais - voltar ao topo">
+          <img class="brand__mark" src="assets/metier-mark.svg" alt="" width="38" height="38">
+          <span class="brand__type">
+            <span class="brand__name">METIER</span>
+            <span class="brand__sub">SERVIÇOS DIGITAIS</span>
+          </span>
+        </a>
+        <p>Design, conteúdo e tecnologia para marcas que querem sair do comum.</p>
+        <p class="footer__tagline">Sua ideia, nossa criação.</p>
+      </div>
+
+      <div class="footer__col">
+        <h3>Serviços</h3>
+        <a href="#servicos">Sites</a>
+        <a href="#servicos">Landing pages</a>
+        <a href="#servicos">Lojas virtuais</a>
+        <a href="#servicos">Identidade visual</a>
+        <a href="#servicos">Design e vídeo</a>
+      </div>
+
+      <div class="footer__col">
+        <h3>Navegação</h3>
+        <a href="#processo">Processo</a>
+        <a href="#precos">Preços</a>
+        <a href="#portfolio">Transparência</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contato">Contato</a>
+      </div>
+
+      <div class="footer__col">
+        <h3>Contato</h3>
+        <a href="https://wa.me/5546991402020" target="_blank" rel="noopener" data-whatsapp>WhatsApp</a>
+        <a href="mailto:contato@metier.com.br">contato@metier.com.br</a>
+        <a href="https://instagram.com/metier.digital" target="_blank" rel="noopener">@metier.digital</a>
+        <span>Brasil · remoto</span>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span id="ano">2026</span> METIER. Todos os direitos reservados.</p>
+      <p>Feito com método, não com pressa.</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/5546991402020" target="_blank" rel="noopener" aria-label="Falar com Rafael no WhatsApp" data-whatsapp>
+    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+    <span data-seller-float-label>Fale com Rafael</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
