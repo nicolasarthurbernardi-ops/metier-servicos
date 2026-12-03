@@ -1520,6 +1520,25 @@ button {
   white-space: nowrap;
 }
 
+/* ---------- tabela de vídeo ---------- */
+
+.site-table--video {
+  min-width: 720px;
+}
+
+.site-table--video tbody td[data-label="Preço por vídeo"],
+.site-table--video tbody td:last-child {
+  min-width: 150px;
+}
+
+.site-table__total {
+  color: var(--ink);
+  font-size: 0.98rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+}
+
 /* ---------- manutenção por quantidade ---------- */
 
 .maintenance {
@@ -2805,6 +2824,16 @@ input:-webkit-autofill:focus {
 
   .site-table__tagline {
     max-width: none;
+  }
+
+  .site-table--video tbody td:last-child {
+    grid-column: auto;
+    padding-top: 12px;
+  }
+
+  .site-table--video tbody td[data-label="Preço por vídeo"],
+  .site-table--video tbody td:last-child {
+    min-width: 0;
   }
 }
 
