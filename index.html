@@ -15,7 +15,7 @@
   <link rel="icon" href="assets/metier-mark.svg" type="image/svg+xml">
   <link rel="preload" href="assets/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261203-feedback">
   <noscript>
     <style>
       .pricing__tabs { display: none; }
@@ -77,6 +77,9 @@
     <symbol id="i-spark" viewBox="0 0 24 24">
       <path d="M12 3c.6 5.4 3.6 8.4 9 9-5.4.6-8.4 3.6-9 9-.6-5.4-3.6-8.4-9-9 5.4-.6 8.4-3.6 9-9Z"/>
     </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1L12 16.9 6.6 19.8l1-6.1L3.2 9.4l6.1-.9L12 3Z"/>
+    </symbol>
   </svg>
 
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -95,6 +98,7 @@
         <a href="#servicos">Serviços</a>
         <a href="#processo">Processo</a>
         <a href="#precos">Preços</a>
+        <a href="#feedbacks">Feedbacks</a>
         <a href="#faq">FAQ</a>
         <a class="nav__cta" href="#contato">Pedir orçamento <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
       </nav>
@@ -801,10 +805,123 @@
       </div>
     </section>
 
+    <section class="section feedback" id="feedbacks" aria-labelledby="feedback-title">
+      <div class="container">
+        <div class="section-head feedback__head">
+          <div>
+            <p class="eyebrow">06 — Feedback</p>
+            <h2 class="section-title" id="feedback-title">A palavra de quem viveu o processo.</h2>
+          </div>
+          <div class="feedback__intro">
+            <p class="section-lead">Feedback de verdade, escrito por quem contratou. Sem depoimento comprado e sem elogio encomendado: o que aparece aqui foi enviado por quem acompanhou o projeto de perto.</p>
+            <p class="feedback__hint">Já trabalhou com a METIER? Conte como foi no formulário ao lado. Seu feedback é publicado nesta página com nome, serviço e nota.</p>
+          </div>
+        </div>
+
+        <div class="feedback__layout">
+          <form class="feedback__form" id="feedback-form" aria-labelledby="feedback-form-title" novalidate>
+            <div class="feedback__form-head">
+              <p class="feedback__form-eyebrow">Sua vez</p>
+              <h3 id="feedback-form-title">Deixe seu feedback</h3>
+              <p>Conte o que funcionou e o que poderia ser melhor. Leva menos de 2 minutos.</p>
+            </div>
+
+            <div class="field">
+              <label for="feedback-name">Seu nome</label>
+              <input id="feedback-name" name="name" type="text" autocomplete="name" maxlength="60" placeholder="Como você quer aparecer" required>
+            </div>
+
+            <div class="field">
+              <label for="feedback-service">Serviço contratado</label>
+              <select id="feedback-service" name="service" required>
+                <option value="">Selecione</option>
+                <option>Site institucional</option>
+                <option>Site personalizado</option>
+                <option>Landing page</option>
+                <option>Loja virtual</option>
+                <option>Identidade visual</option>
+                <option>Design gráfico</option>
+                <option>Edição de vídeo</option>
+                <option>Manutenção por quantidade</option>
+                <option>Outro</option>
+              </select>
+            </div>
+
+            <fieldset class="rating" aria-describedby="rating-value">
+              <legend>Nota</legend>
+              <div class="rating__stars">
+                <input type="radio" id="nota-5" name="rating" value="5" required>
+                <label for="nota-5"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg><span class="sr-only">5 estrelas</span></label>
+                <input type="radio" id="nota-4" name="rating" value="4" required>
+                <label for="nota-4"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg><span class="sr-only">4 estrelas</span></label>
+                <input type="radio" id="nota-3" name="rating" value="3" required>
+                <label for="nota-3"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg><span class="sr-only">3 estrelas</span></label>
+                <input type="radio" id="nota-2" name="rating" value="2" required>
+                <label for="nota-2"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg><span class="sr-only">2 estrelas</span></label>
+                <input type="radio" id="nota-1" name="rating" value="1" required>
+                <label for="nota-1"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg><span class="sr-only">1 estrela</span></label>
+              </div>
+              <p class="rating__value" id="rating-value" aria-live="polite">Selecione uma nota</p>
+            </fieldset>
+
+            <div class="field">
+              <label for="feedback-message">Seu feedback</label>
+              <textarea id="feedback-message" name="message" rows="5" minlength="10" maxlength="600" placeholder="O que você achou do atendimento, do prazo e do resultado?" required></textarea>
+              <span class="field__counter" id="feedback-counter"><span id="feedback-chars">0</span>/600</span>
+            </div>
+
+            <label class="consent">
+              <input id="feedback-consent" name="consent" type="checkbox" required>
+              <span>Autorizo a publicação deste feedback no site, com meu nome e serviço.</span>
+            </label>
+
+            <div class="feedback__hp" aria-hidden="true">
+              <label for="feedback-website">Não preencha este campo</label>
+              <input id="feedback-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button class="btn btn--primary btn--full" type="submit">
+              <span data-feedback-submit-label>Publicar feedback</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg>
+            </button>
+            <p class="form__status" id="feedback-status" role="status" aria-live="polite"></p>
+            <p class="form__privacy">Seu feedback fica público com nome, serviço e nota. Não envie telefone, e-mail ou dados sensíveis. Para remover depois, fale com a gente.</p>
+          </form>
+
+          <div class="feedback__wall" aria-labelledby="feedback-wall-title">
+            <div class="feedback__wall-head">
+              <div>
+                <p class="feedback__form-eyebrow">Publicados</p>
+                <h3 id="feedback-wall-title">O que estão dizendo</h3>
+              </div>
+              <p class="feedback__count" id="feedback-count" aria-live="polite"></p>
+            </div>
+
+            <div class="feedback__summary" id="feedback-summary" hidden>
+              <span class="feedback__average" id="feedback-average">0,0</span>
+              <span class="feedback__summary-copy">
+                <strong id="feedback-average-label">Média de 0 feedbacks</strong>
+                <span>de 5 estrelas</span>
+              </span>
+            </div>
+
+            <div class="feedback__list" id="feedback-list" aria-busy="true">
+              <p class="feedback__state">Carregando feedbacks...</p>
+            </div>
+
+            <button class="btn btn--ghost feedback__more" id="feedback-more" type="button" hidden>
+              Ver mais feedbacks
+              <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section faq" id="faq" aria-labelledby="faq-title">
       <div class="container faq__inner">
         <div class="faq__intro">
-          <p class="eyebrow">06 — Dúvidas</p>
+          <p class="eyebrow">07 — Dúvidas</p>
           <h2 class="section-title" id="faq-title">Perguntas que sempre aparecem.</h2>
           <p class="section-lead">Se a sua não estiver aqui, chama no WhatsApp. A gente responde sem enrolação.</p>
           <a class="btn btn--ghost" href="#contato">Falar com a METIER <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
@@ -867,7 +984,7 @@
     <section class="section contact" id="contato" aria-labelledby="contato-title">
       <div class="container contact__inner">
         <div class="contact__copy">
-          <p class="eyebrow">07 — Vamos começar</p>
+          <p class="eyebrow">08 — Vamos começar</p>
           <h2 class="section-title" id="contato-title">Sua ideia, nossa criação.</h2>
           <p class="section-lead">Conte o que você precisa. Em até 1 dia útil, você recebe um retorno com os próximos passos — sem compromisso.</p>
 
@@ -984,6 +1101,7 @@
         <a href="#processo">Processo</a>
         <a href="#precos">Preços</a>
         <a href="#portfolio">Transparência</a>
+        <a href="#feedbacks">Feedbacks</a>
         <a href="#faq">FAQ</a>
         <a href="#contato">Contato</a>
       </div>
@@ -1008,6 +1126,7 @@
     <span data-seller-float-label>Fale com Rafael</span>
   </a>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=20261203-feedback"></script>
+  <script src="feedback.js?v=20261203-feedback2"></script>
 </body>
 </html>
